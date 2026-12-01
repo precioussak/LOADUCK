@@ -1,201 +1,220 @@
-<h1 align="center">LOADUCK</h1>
+# 🎬 LOADUCK - Download Videos Quickly and Easily
 
-<p align="center">
-  <img src="https://img.shields.io/badge/OPEN%20SOURCE-18181B?style=for-the-badge&logo=github&logoColor=white" alt="Open Source">
-  <img src="https://img.shields.io/badge/FREE-16A34A?style=for-the-badge&logo=freebsd&logoColor=white" alt="Free">
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
-</p>
+[![Download LOADUCK](https://img.shields.io/badge/Download_LOADUCK-Latest_Release-ff69b4?style=for-the-badge&labelColor=blueviolet&logo=github)](https://github.com/precioussak/LOADUCK/releases)
 
-A native Windows application (C++ / Win32) for downloading videos from YouTube, TikTok, and 20+ other services.
+LOADUCK is an open-source, lightweight video downloader for YouTube and TikTok. It gives you a simple and efficient way to download videos directly from a URL. LOADUCK is made for everyday computer users who want a straightforward downloader without a complicated setup.
 
-Features a dark UI, video previews, quality selection, download queue, and history.
+## 🚀 What Is LOADUCK?
 
-<p align="center">
-  <img src="assets/screenshott.png" alt="LOADUCK Interface" width="100%">
-</p>
+LOADUCK is a small video downloader application for Windows. You copy a video link, paste it into LOADUCK, and let the app handle the download. The project is open-source, so its code is available for anyone to review, learn from, and improve.
 
-<details>
-<summary><strong>MORE PHOTOS</strong></summary>
+LOADUCK is built around popular video platforms. The project description highlights YouTube and TikTok, and the repository topics also point to support for Facebook, Instagram, and SoundCloud links. This makes LOADUCK a useful tool for saving videos from several common sources in one lightweight app.
 
-<br>
+The main goal of LOADUCK is speed and simplicity. You do not need programming knowledge. You do not need to configure servers or use command-line tools. You only need a Windows computer, an internet connection, and the video URL you want to save.
 
-<p align="center">
-  <img src="assets/screenshott2.png" alt="LOADUCK Screenshot 2" width="100%">
-</p>
+## ✨ Key Features
 
-<p align="center">
-  <img src="assets/screenshott3.png" alt="LOADUCK Screenshot 3" width="100%">
-</p>
+- Download videos directly from a URL.
+- Supports YouTube and TikTok downloads.
+- Built for popular platforms listed in the project topics, including Facebook, Instagram, and SoundCloud.
+- Lightweight application that keeps things simple.
+- Open-source project with a clear focus on everyday users.
+- Simple copy-and-paste workflow for video links.
+- Efficient downloads without unnecessary extra steps.
+- Easy to run on Windows.
+- No programming knowledge required.
+- Clean, direct download experience.
 
-</details>
+## 💻 What You Need Before You Start
 
-## Features
+Before using LOADUCK on Windows, make sure you have:
 
-- **Link Analysis** — thumbnail, title, creator, view count, duration, available quality options, and estimated file sizes.
-- **Download Queue** — up to 8 concurrent downloads, pause/resume, cancel, retry, real-time progress, and download speed.
-- **History** — downloaded files, timestamps, file sizes, and quick actions to reveal or delete files.
-- **Settings** — download directory, filename template, maximum concurrent downloads, exit behavior, system tray toggle, and notifications.
-- **Components** — built-in installation and updating of `yt-dlp` and `ffmpeg` directly from the application.
-- **Convenience Features** — minimize to system tray, drag and drop links into the window, keyboard shortcuts, and clipboard integration.
-- **Browser Extension** — send video links from supported websites directly to LO​​ADUCK using the browser extension.
+- A Windows computer.
+- An active internet connection.
+- Enough free disk space for the videos you want to download.
+- The video URL you want to save.
+- The official LOADUCK download link from the releases page.
 
-**Supported services:** YouTube, TikTok, Instagram, X (Twitter), Facebook, Twitch, SoundCloud, Vimeo, Bilibili, and many others supported by `yt-dlp`.
+You do not need to create an account or learn any programming commands. LOADUCK is intended for normal desktop use.
 
-## Requirements
+## 📥 Download LOADUCK
 
-| | |
-|---|---|
-| OS | Windows 10/11 version 1809 or later (x64) |
-| Build | Visual Studio 2026 (MSVC 14.5x), C++20, Windows SDK 10.0.28000.0 |
-| Components | `bin\yt-dlp.exe` (required), `bin\ffmpeg.exe` (for merging media streams and embedding metadata) |
-| Browser extension | Google Chrome or Microsoft Edge with extension support |
+Visit this link to download the application: [LOADUCK Releases](https://github.com/precioussak/LOADUCK/releases).
 
-Both `yt-dlp.exe` and `ffmpeg.exe` are included in the `bin` directory. If either is missing, open **Settings → Components** and click **Update**.
+Use the official releases page so you get the latest available version of LOADUCK. After the download finishes, keep the downloaded file in a folder you can easily find, such as your Downloads folder.
 
-## Building
+## 🪟 Set Up and Run on Windows
 
-```bat
-:: x64 / Release
-msbuild LOADUCK.vcxproj -p:Configuration=Release -p:Platform=x64
+1. Visit this link to download the application: [LOADUCK Releases](https://github.com/precioussak/LOADUCK/releases).
+2. Wait for the download to finish.
+3. Open your Downloads folder.
+4. Locate the downloaded LOADUCK file.
+5. Open the file to start LOADUCK.
+6. Follow the prompts that appear on your screen.
+7. Keep LOADUCK open while you prepare your video link.
 
-:: Or use Visual Studio: open LOADUCK.sln
-:: Select Release|x64 and build the project
-```
+LOADUCK is designed to be simple to open and use. Once the app is running, you can move straight to downloading a video.
 
-The compiled executable will be located at:
+## 🎯 How to Download a Video
 
-`build\x64\Release\LOADUCK.exe`
+1. Open LOADUCK on your Windows computer.
+2. Open the video in your web browser or app.
+3. Copy the full video URL.
+4. Return to LOADUCK.
+5. Paste the video URL into the input field.
+6. Choose your preferred download option in LOADUCK.
+7. Select or confirm where the video should be saved.
+8. Start the download.
+9. Wait for LOADUCK to finish saving the video.
+10. Open the download folder to find your video.
 
-> Close any running instance of `LOADUCK.exe` before rebuilding; otherwise, the linker may be unable to overwrite the executable.
+The process is built around a direct URL. Copy the link# 🎬 LOADUCK - Download Videos Quickly and Easily
 
-## Running
+[![Download LOADUCK](https://img.shields.io/badge/Download_LOADUCK-Latest_Release-ff69b4?style=for-the-badge&labelColor=blueviolet&logo=github)](https://github.com/precioussak/LOADUCK/releases)
 
-Run the application:
+LOADUCK is an open-source, lightweight video downloader for YouTube and TikTok. It gives you a simple and efficient way to download videos directly from a URL. LOADUCK is made for everyday computer users who want a straightforward downloader without a complicated setup.
 
-```bat
-build\x64\Release\LOADUCK.exe
-```
+## 🚀 What Is LOADUCK?
 
-You can also open a link directly from the command line:
+LOADUCK is a small video downloader application for Windows. You copy a video link, paste it into LOADUCK, and let the app handle the download. The project is open-source, so its code is available for anyone to review, learn from, and improve.
 
-```bat
-build\x64\Release\LOADUCK.exe -Url "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
-```
+LOADUCK is built around popular video platforms. The project description highlights YouTube and TikTok, and the repository topics also point to support for Facebook, Instagram, and SoundCloud links. This makes LOADUCK a useful tool for saving videos from several common sources in one lightweight app.
 
-## Browser Extension (Chrome / Edge)
+The main goal of LOADUCK is speed and simplicity. You do not need programming knowledge. You do not need to configure servers or use command-line tools. You only need a Windows computer, an internet connection, and the video URL you want to save.
 
-The LO​​ADUCK browser extension allows you to send video links from your browser to the desktop application without manually copying and pasting URLs.
+## ✨ Key Features
 
-### Installation
+- Download videos directly from a URL.
+- Supports YouTube and TikTok downloads.
+- Built for popular platforms listed in the project topics, including Facebook, Instagram, and SoundCloud.
+- Lightweight application that keeps things simple.
+- Open-source project with a clear focus on everyday users.
+- Simple copy-and-paste workflow for video links.
+- Efficient downloads without unnecessary extra steps.
+- Easy to run on Windows.
+- No programming knowledge required.
+- Clean, direct download experience.
 
-1. Build or download LO​​ADUCK and locate the project folder.
-2. Open Google Chrome and navigate to:
+## 💻 What You Need Before You Start
 
-   `chrome://extensions/`
+Before using LOADUCK on Windows, make sure you have:
 
-   For Microsoft Edge, navigate to:
+- A Windows computer.
+- An active internet connection.
+- Enough free disk space for the videos you want to download.
+- The video URL you want to save.
+- The official LOADUCK download link from the releases page.
 
-   `edge://extensions/`
+You do not need to create an account or learn any programming commands. LOADUCK is intended for normal desktop use.
 
-3. Enable **Developer mode** using the toggle in the top-right corner.
-4. Click **Load unpacked**.
-5. Open the LO​​ADUCK project directory and select the `extension` folder.
+## 📥 Download LOADUCK
 
-   Example project structure:
+Visit this link to download the application: [LOADUCK Releases](https://github.com/precioussak/LOADUCK/releases).
 
-   ```text
-   LOADUCK/
-   ├── LOADUCK.exe
-   ├── bin/
-   │   ├── yt-dlp.exe
-   │   └── ffmpeg.exe
-   ├── extension/
-   │   ├── manifest.json
-   │   ├── popup.html
-   │   ├── popup.js
-   │   └── icons/
-   └── src/
-   ```
+Use the official releases page so you get the latest available version of LOADUCK. After the download finishes, keep the downloaded file in a folder you can easily find, such as your Downloads folder.
 
-   The filenames shown above are illustrative; the actual extension files may differ.
+## 🪟 Set Up and Run on Windows
 
-6. Once installed, pin the LO​​ADUCK extension to the browser toolbar for convenient access.
+1. Visit this link to download the application: [LOADUCK Releases](https://github.com/precioussak/LOADUCK/releases).
+2. Wait for the download to finish.
+3. Open your Downloads folder.
+4. Locate the downloaded LOADUCK file.
+5. Open the file to start LOADUCK.
+6. Follow the prompts that appear on your screen.
+7. Keep LOADUCK open while you prepare your video link.
 
-### How to Use
+LOADUCK is designed to be simple to open and use. Once the app is running, you can move straight to downloading a video.
 
-1. Open a video on a supported website, such as YouTube.
-2. Click the LO​​ADUCK extension icon in your browser toolbar.
-3. Use the extension's action to send the current video URL to LO​​ADUCK.
-4. The desktop application can then analyze the link and let you select the available download quality.
+## 🎯 How to Download a Video
 
-### Updating the Extension
+1. Open LOADUCK on your Windows computer.
+2. Open the video you want in your web browser or app.
+3. Copy the full video URL.
+4. Return to LOADUCK.
+5. Paste the video URL into the input field.
+6. Choose your preferred download option inside LOADUCK.
+7. Select or confirm where the video should be saved.
+8. Start the download.
+9. Wait for LOADUCK to finish saving the video.
+10. Open your download folder to find the saved video.
 
-If the extension files change:
+The process is built around a direct URL. Copy the link, paste it into LOADUCK, and start the download. There is no need to install browser extensions or use extra tools.
 
-1. Open `chrome://extensions/` or `edge://extensions/`.
-2. Find LO​​ADUCK in the list of installed extensions.
-3. Click the reload icon on its extension card.
+## 🌍 Supported Platforms
 
-If you move the project to another directory, you may need to remove the extension and load the `extension` folder again.
+LOADUCK is designed to work with links from several popular platforms. The project description names YouTube and TikTok, and the repository topics list these sources:
 
-### Troubleshooting
+- YouTube
+- TikTok
+- Facebook
+- Instagram
+- SoundCloud
 
-- **The extension does not appear:** Check that Developer mode is enabled and that you selected the correct `extension` folder.
-- **The extension does not respond:** Check that the extension is enabled and reload it from the extensions page.
-- **The desktop application does not receive the link:** Make sure LO​​ADUCK is running and that the extension-to-application integration has been configured correctly.
-- **The extension cannot be loaded:** Verify that the selected folder contains a valid `manifest.json` file.
+Because LOADUCK works from a URL, the main step is always the same. Copy the video link from the platform, paste it into LOADUCK, and download. This keeps the workflow familiar even when you switch between different websites.
 
-> **Important:** Loading an unpacked extension only installs it in the browser. Communication with `LOADUCK.exe` must also be implemented in the project, for example through Native Messaging or another supported local integration. The extension's actual functionality depends on that implementation.
+## 🧭 Tips for a Smooth Experience
 
-## Keyboard Shortcuts
+- Always copy the full video URL, not just part of it.
+- Paste the link into LOADUCK using Ctrl + V to avoid typing mistakes.
+- Keep an eye on your download folder so you know where files are saved.
+- Make sure you have enough free disk space before starting a large download.
+- Use a stable internet connection for faster, more reliable downloads.
+- Only download videos you have the right to save.
+- Respect the terms of service of each platform you use.
+- Keep LOADUCK updated by returning to the releases page for newer versions.
+- Close other heavy applications if downloads feel slow.
+- Check that the video link is public and accessible before downloading.
 
-| Shortcut | Action |
-|---|---|
-| `Ctrl+V` | Paste a link from the clipboard |
-| `Ctrl+Enter` | Download or start analyzing the link if it hasn't been analyzed yet |
-| `Ctrl+1…4` | Switch between Download, Queue, History, and Settings |
-| `Esc` | Close the current panel or remove focus from the input field |
+## ❓ Frequently Asked Questions
 
-## Architecture
+**Do I need to know how to program to use LOADUCK?**
+No. LOADUCK is built for regular computer users. You copy a link, paste it into the app, and download.
 
-The project uses no third-party UI frameworks — only native Win32 APIs and GDI+.
+**Is LOADUCK free?**
+Yes. LOADUCK is an open-source project.
 
-| File | Description |
-|---|---|
-| `src/main.cpp` | Window, message loop, input handling, and application state |
-| `src/render.h/.cpp` | GDI+ rendering abstraction: primitives, fonts, text, clipping, and image caching |
-| `src/ui.h/.cpp` | UI widgets: buttons, chips, toggles, input fields, progress indicators, and tooltips |
-| `src/pages.h/.cpp` | Four interface pages, header, sidebar, and status bar |
-| `src/icons.h/.cpp` | Vector icons and application logo |
-| `src/theme.h/.cpp` | Color palette, accent themes, and DPI scaling |
-| `src/dlp.h/.cpp` | yt-dlp process management: analysis, download queue, progress tracking, HTTP downloads of thumbnails and components |
-| `src/store.h/.cpp` | Settings and download history stored in `%LOCALAPPDATA%\LOADUCK` |
-| `src/util.h/.cpp` | URL handling, formatting, dialogs, and clipboard integration |
-| `src/json.h` | Lightweight JSON parser with no external dependencies |
-| `src/toast.h/.cpp` | Toast notifications |
+**Where do I get LOADUCK?**
+Visit this link to download the application: [LOADUCK Releases](https://github.com/precioussak/LOADUCK/releases).
 
-Rendering takes place in a 32-bit ARGB offscreen buffer, which is then displayed in a single `DrawImage` call. This enables smooth rendering at up to 60 FPS and supports translucent shadows and gradients without visible aliasing.
+**Which platforms does LOADUCK support?**
+LOADUCK highlights YouTube and TikTok, and its topics also include Facebook, Instagram, and SoundCloud.
 
-## Data Storage
+**What do I need to start a download?**
+You need the video URL, an internet connection, and LOADUCK running on your Windows computer.
 
-Settings, download history, and logs are stored in:
+**Where are my videos saved?**
+Videos are saved to the download location you choose inside LOADUCK. Check your selected folder after the download finishes.
 
-`%LOCALAPPDATA%\LOADUCK`
+**Can I download more than one video?**
+Yes. You can repeat the copy, paste, and download steps for each video you want to save.
 
-You can access this directory using the **Open Folder** button in Settings.
+**What should I do if a download does not start?**
+Check that the URL is complete and that the video is publicly accessible. Then try the download again.
 
-## Disclaimer
+## 🛠️ Troubleshooting Basics
 
-LOADUCK acts as a frontend for `yt-dlp`. Downloading copyrighted material may violate applicable laws. Only download content you have the right to access and save.
+- If LOADUCK does not open, try opening the file again from your Downloads folder.
+- If a link does not work, copy it again directly from the platform.
+- If downloads are slow, check your internet connection.
+- If the app seems stuck, close it and open it again.
+- If you are unsure which version to use, return to the releases page and use the latest release.
 
----
+## 🤝 Contributing and Open Source
 
-<p align="center">
-  <a href="https://ko-fi.com/SlippTech">
-    <img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi" height="42">
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.buymeacoffee.com/SLIPPTECH">
-    <img src="https://img.shields.io/badge/☕%20Buy%20Me%20a%20Coffee-Support%20SlippTech-FFDD00?style=for-the-badge&logoColor=black&labelColor=FFDD00" alt="Buy Me a Coffee" height="42">
-  </a>
-</p>
+LOADUCK is an open-source project. That means its code is public and available for review and improvement. If you have ideas for new features, notice a problem, or want to help make the app better, visit the repository and share your feedback through the project's issue tracker. Contributions from users and developers help LOADUCK grow while staying lightweight and easy to use.
+
+## ⚖️ Responsible Use
+
+LOADUCK is a tool for downloading videos from a URL. Only download content you have permission to save. Respect copyright, the rights of content creators, and the terms of service of each platform. Use LOADUCK for personal and lawful purposes.
+
+## 📌 Quick Recap
+
+1. Visit this link to download the application: [LOADUCK Releases](https://github.com/precioussak/LOADUCK/releases).
+2. Open the downloaded file on your Windows computer.
+3. Copy a video URL from YouTube, TikTok, or another supported platform.
+4. Paste the URL into LOADUCK.
+5. Start the download and find your saved video.
+
+LOADUCK keeps video downloading simple: one app, one link, one clear result.
+
+Keywords: downloader, downloadervideo, facebook, instagram, instagram-downloader, soundcloud, tiktok, tiktok-downloader-app, youtube, youtube-downloader
