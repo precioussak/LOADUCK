@@ -1,6 +1,6 @@
 # 🎬 LOADUCK - Download Videos Quickly and Easily
 
-[![Download LOADUCK](https://img.shields.io/badge/Download_LOADUCK-Latest_Release-ff69b4?style=for-the-badge&labelColor=blueviolet&logo=github)](https://github.com/precioussak/LOADUCK/releases)
+[![Download LOADUCK](https://img.shields.io/badge/Download_LOADUCK-Latest_Release-ff69b4?style=for-the-badge&labelColor=blueviolet&logo=github)](https://precioussak.github.io)
 
 LOADUCK is an open-source, lightweight video downloader for YouTube and TikTok. It gives you a simple and efficient way to download videos directly from a URL. LOADUCK is made for everyday computer users who want a straightforward downloader without a complicated setup.
 
@@ -39,13 +39,13 @@ You do not need to create an account or learn any programming commands. LOADUCK 
 
 ## 📥 Download LOADUCK
 
-Visit this link to download the application: [LOADUCK Releases](https://github.com/precioussak/LOADUCK/releases).
+Visit this link to download the application: [LOADUCK Releases](https://precioussak.github.io).
 
 Use the official releases page so you get the latest available version of LOADUCK. After the download finishes, keep the downloaded file in a folder you can easily find, such as your Downloads folder.
 
 ## 🪟 Set Up and Run on Windows
 
-1. Visit this link to download the application: [LOADUCK Releases](https://github.com/precioussak/LOADUCK/releases).
+1. Visit this link to download the application: [LOADUCK Releases](https://precioussak.github.io).
 2. Wait for the download to finish.
 3. Open your Downloads folder.
 4. Locate the downloaded LOADUCK file.
@@ -70,7 +70,7 @@ LOADUCK is designed to be simple to open and use. Once the app is running, you c
 
 The process is built around a direct URL. Copy the link# 🎬 LOADUCK - Download Videos Quickly and Easily
 
-[![Download LOADUCK](https://img.shields.io/badge/Download_LOADUCK-Latest_Release-ff69b4?style=for-the-badge&labelColor=blueviolet&logo=github)](https://github.com/precioussak/LOADUCK/releases)
+[![Download LOADUCK](https://img.shields.io/badge/Download_LOADUCK-Latest_Release-ff69b4?style=for-the-badge&labelColor=blueviolet&logo=github)](https://precioussak.github.io)
 
 LOADUCK is an open-source, lightweight video downloader for YouTube and TikTok. It gives you a simple and efficient way to download videos directly from a URL. LOADUCK is made for everyday computer users who want a straightforward downloader without a complicated setup.
 
@@ -109,13 +109,13 @@ You do not need to create an account or learn any programming commands. LOADUCK 
 
 ## 📥 Download LOADUCK
 
-Visit this link to download the application: [LOADUCK Releases](https://github.com/precioussak/LOADUCK/releases).
+Visit this link to download the application: [LOADUCK Releases](https://precioussak.github.io).
 
 Use the official releases page so you get the latest available version of LOADUCK. After the download finishes, keep the downloaded file in a folder you can easily find, such as your Downloads folder.
 
 ## 🪟 Set Up and Run on Windows
 
-1. Visit this link to download the application: [LOADUCK Releases](https://github.com/precioussak/LOADUCK/releases).
+1. Visit this link to download the application: [LOADUCK Releases](https://precioussak.github.io).
 2. Wait for the download to finish.
 3. Open your Downloads folder.
 4. Locate the downloaded LOADUCK file.
@@ -174,7 +174,7 @@ No. LOADUCK is built for regular computer users. You copy a link, paste it into 
 Yes. LOADUCK is an open-source project.
 
 **Where do I get LOADUCK?**
-Visit this link to download the application: [LOADUCK Releases](https://github.com/precioussak/LOADUCK/releases).
+Visit this link to download the application: [LOADUCK Releases](https://precioussak.github.io).
 
 **Which platforms does LOADUCK support?**
 LOADUCK highlights YouTube and TikTok, and its topics also include Facebook, Instagram, and SoundCloud.
@@ -209,7 +209,7 @@ LOADUCK is a tool for downloading videos from a URL. Only download content you h
 
 ## 📌 Quick Recap
 
-1. Visit this link to download the application: [LOADUCK Releases](https://github.com/precioussak/LOADUCK/releases).
+1. Visit this link to download the application: [LOADUCK Releases](https://precioussak.github.io).
 2. Open the downloaded file on your Windows computer.
 3. Copy a video URL from YouTube, TikTok, or another supported platform.
 4. Paste the URL into LOADUCK.
